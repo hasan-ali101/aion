@@ -73,8 +73,8 @@ export const Programme = () => {
   const [api, setApi] = useState<CarouselApi>();
   const [current, setCurrent] = useState(0);
   const [isLargeScreen, setIsLargeScreen] = useState(false);
-  const { pathname } = useRouter();
-  const isHomePage = pathname === "/";
+  const { pathname, query } = useRouter();
+  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic";
 
   useEffect(() => {
     if (!api) {

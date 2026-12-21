@@ -21,7 +21,7 @@ const getTeam = (isHomePage: boolean): TeamMember[] => [
           {`Matt is a consultant psychiatrist and group analytic psychotherapist
           with many years’ experience across inpatient and community settings in
           the NHS, private and third sectors. He was previously the Medical Lead
-          to Awakn’s London clinic, which offered ${isHomePage ? "KAP" : "KAP"}.`}
+          to Awakn’s London clinic.`}
         </p>
         <p>
           His approach is informed by the idea that many of the problems we
@@ -232,7 +232,7 @@ const getTeam = (isHomePage: boolean): TeamMember[] => [
         </p>
         <p>
           Carol is passionate about exploring alternative therapy models, such
-          as Internal Family Systems (IFS). She has received training in MDMA
+          as Internal Family Systems (IFS). She has received further training in psychedelic
           Assisted Therapy via MAPS.
         </p>
       </div>

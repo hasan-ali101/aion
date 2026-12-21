@@ -45,7 +45,7 @@ export const testimonials = [
       shirt: "#5c3a1a",
     },
     quote:
-      "The service provided at Aion was **exceptional**. This was my second KAP course, and the support that I received throughout was **brilliant**. **I am now in a different place** and very grateful to Aion for that.",
+      "The service provided at Aion was **exceptional**. This was my second treatment course, and the support that I received throughout was **brilliant**. **I am now in a different place** and very grateful to Aion for that.",
   },
   {
     id: 2,

@@ -111,9 +111,9 @@ const MainCard = ({
 };
 
 export const What = () => {
-  const { pathname } = useRouter();
-  const isHomePage = pathname === "/";
-
+  const { pathname, query } = useRouter();
+  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic";
+  
   return (
     <FadeIn>
       <div
