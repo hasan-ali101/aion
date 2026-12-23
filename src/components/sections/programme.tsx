@@ -74,7 +74,7 @@ export const Programme = () => {
   const [current, setCurrent] = useState(0);
   const [isLargeScreen, setIsLargeScreen] = useState(false);
   const { pathname, query } = useRouter();
-  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic";
+  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic" || query.condition === "depression-treatment-clinic-uk";
 
   useEffect(() => {
     if (!api) {

@@ -112,7 +112,7 @@ const MainCard = ({
 
 export const What = () => {
   const { pathname, query } = useRouter();
-  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic";
+  const isHomePage = pathname === "/" || query.condition === "mental-health-clinic" || query.condition === "depression-treatment-clinic-uk";
   
   return (
     <FadeIn>
